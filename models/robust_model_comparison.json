@@ -1,0 +1,200 @@
+{
+  "evaluation_context": "PlantVillage held-out test split; this is in-distribution evaluation, not an independent real-world field evaluation.",
+  "test_image_count": 323,
+  "class_names": [
+    "Early Blight",
+    "Healthy",
+    "Late Blight"
+  ],
+  "model_selection_metric": "validation macro F1",
+  "models": {
+    "baseline_cnn": {
+      "test_accuracy": 0.7430340647697449,
+      "precision_macro": 0.7231737666520276,
+      "recall_macro": 0.778743961352657,
+      "f1_macro": 0.6915984088942825,
+      "class_names": [
+        "Early Blight",
+        "Healthy",
+        "Late Blight"
+      ],
+      "confusion_matrix": [
+        [
+          148,
+          2,
+          0
+        ],
+        [
+          3,
+          20,
+          0
+        ],
+        [
+          56,
+          22,
+          72
+        ]
+      ],
+      "classification_report": {
+        "Early Blight": {
+          "precision": 0.714975845410628,
+          "recall": 0.9866666666666667,
+          "f1-score": 0.8291316526610644,
+          "support": 150
+        },
+        "Healthy": {
+          "precision": 0.45454545454545453,
+          "recall": 0.8695652173913043,
+          "f1-score": 0.5970149253731344,
+          "support": 23
+        },
+        "Late Blight": {
+          "precision": 1.0,
+          "recall": 0.48,
+          "f1-score": 0.6486486486486487,
+          "support": 150
+        },
+        "accuracy": 0.7430340557275542,
+        "macro avg": {
+          "precision": 0.7231737666520276,
+          "recall": 0.778743961352657,
+          "f1-score": 0.6915984088942825,
+          "support": 323
+        },
+        "weighted avg": {
+          "precision": 0.8287954249725685,
+          "recall": 0.7430340557275542,
+          "f1-score": 0.7287875804335574,
+          "support": 323
+        }
+      },
+      "test_image_count": 323
+    },
+    "mobilenetv2_original": {
+      "test_accuracy": 0.9783281683921814,
+      "precision_macro": 0.9440813362381989,
+      "recall_macro": 0.9844444444444443,
+      "f1_macro": 0.9620694083060183,
+      "class_names": [
+        "Early Blight",
+        "Healthy",
+        "Late Blight"
+      ],
+      "confusion_matrix": [
+        [
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          0
+        ],
+        [
+          3,
+          4,
+          143
+        ]
+      ],
+      "classification_report": {
+        "Early Blight": {
+          "precision": 0.9803921568627451,
+          "recall": 1.0,
+          "f1-score": 0.99009900990099,
+          "support": 150
+        },
+        "Healthy": {
+          "precision": 0.8518518518518519,
+          "recall": 1.0,
+          "f1-score": 0.92,
+          "support": 23
+        },
+        "Late Blight": {
+          "precision": 1.0,
+          "recall": 0.9533333333333334,
+          "f1-score": 0.9761092150170648,
+          "support": 150
+        },
+        "accuracy": 0.978328173374613,
+        "macro avg": {
+          "precision": 0.9440813362381989,
+          "recall": 0.9844444444444443,
+          "f1-score": 0.9620694083060183,
+          "support": 323
+        },
+        "weighted avg": {
+          "precision": 0.9803449415541929,
+          "recall": 0.978328173374613,
+          "f1-score": 0.9786106307668985,
+          "support": 323
+        }
+      },
+      "test_image_count": 323
+    },
+    "mobilenetv2_robust": {
+      "training_accuracy": 0.9780876636505127,
+      "validation_accuracy": 0.9783281683921814,
+      "test_accuracy": 0.9752321839332581,
+      "precision_macro": 0.9416082749416083,
+      "recall_macro": 0.9822222222222222,
+      "f1_macro": 0.9599105145413871,
+      "class_names": [
+        "Early Blight",
+        "Healthy",
+        "Late Blight"
+      ],
+      "confusion_matrix": [
+        [
+          147,
+          0,
+          3
+        ],
+        [
+          0,
+          23,
+          0
+        ],
+        [
+          1,
+          4,
+          145
+        ]
+      ],
+      "classification_report": {
+        "Early Blight": {
+          "precision": 0.9932432432432432,
+          "recall": 0.98,
+          "f1-score": 0.9865771812080537,
+          "support": 150
+        },
+        "Healthy": {
+          "precision": 0.8518518518518519,
+          "recall": 1.0,
+          "f1-score": 0.92,
+          "support": 23
+        },
+        "Late Blight": {
+          "precision": 0.9797297297297297,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9731543624161074,
+          "support": 150
+        },
+        "accuracy": 0.9752321981424149,
+        "macro avg": {
+          "precision": 0.9416082749416083,
+          "recall": 0.9822222222222222,
+          "f1-score": 0.9599105145413871,
+          "support": 323
+        },
+        "weighted avg": {
+          "precision": 0.9768995001193144,
+          "recall": 0.9752321981424149,
+          "f1-score": 0.9756028840359883,
+          "support": 323
+        }
+      },
+      "test_image_count": 323
+    }
+  }
+}

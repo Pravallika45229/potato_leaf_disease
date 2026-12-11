@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+
+models/*.keras
+models/*.h5
+models/evaluation.json
+models/*_curves.png
+models/confusion_matrix.png
+models/*_confusion_matrix.png
+models/model_comparison.json
+
+training/.ipynb_checkpoints/
